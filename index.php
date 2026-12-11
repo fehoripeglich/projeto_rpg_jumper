@@ -311,7 +311,6 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         .card-avatar {
             width: 100%;
             height: 180px;
-            object-fit: cover;
             background: #FFC0CB;
         }
 
@@ -331,12 +330,14 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         .card-info {
             font-size: 13px;
-            color:#FF1493;
+            color: #FF1493;
             margin-bottom: 8px;
+
         }
 
         .card-info span {
             margin-right: 8px;
+            color: #FFC0CB;
 
         }
 
