@@ -64,7 +64,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         body {
             font-family: 'Segoe UI', sans-serif;
-            background-color: #0f0f1a;
+            background-color: #FF69B4;
             color: #e0e0e0;
             min-height: 100vh;
             padding: 30px 20px;
@@ -81,20 +81,20 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         .topo-titulo h1 {
             font-size: 26px;
-            color: #FF69B4;
+            color: #C71585;
         }
 
         .topo-titulo p {
             font-size: 14px;
-            color: #FF69B4;
+            color: #C71585;
             margin-top: 4px;
         }
 
         .btn-forjar {
             display: inline-block;
             padding: 12px 28px;
-            background: linear-gradient(135deg, #c0192e, #e0245e);
-            color: #fff;
+            background: #ff0088;
+            color: #C71585;
             text-decoration: none;
             border-radius: 6px;
             font-weight: bold;
@@ -117,7 +117,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         .usuario-logado {
             font-size: 14px;
-            color: #9b6dbb;
+            color: #C71585;
             margin-right: 4px;
         }
 
@@ -126,7 +126,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         .btn-sair {
             padding: 10px 18px;
             background: transparent;
-            color: #888;
+            color: #C71585;
             border: 1px solid #2a2a4a;
             text-decoration: none;
             border-radius: 6px;
@@ -139,7 +139,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         .btn-entrar-topo {
             padding: 12px 24px;
             background: linear-gradient(135deg, #6c3483, #8e44ad);
-            color: #fff;
+            color: #C71585;
             text-decoration: none;
             border-radius: 6px;
             font-weight: bold;
@@ -175,7 +175,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         }
 
         .stat-card {
-            background: #16213e;
+            background: #FFC0CB;
             border: 1px solid #2a2040;
             border-top: 3px solid #8e44ad;
             border-radius: 10px;
@@ -250,8 +250,8 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         .btn-buscar {
             padding: 10px 24px;
-            background: linear-gradient(135deg, #5b2c6f, #8e44ad);
-            color: #fff;
+            background: #FF69B4;
+            color: #FF1493;
             border: none;
             border-radius: 6px;
             font-size: 14px;
@@ -262,7 +262,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
         }
 
         .btn-buscar:hover {
-            box-shadow: 0 4px 20px rgba(142,68,173,0.4);
+            box-shadow: 0 4px 20px rgba(255, 0, 128, 0.4);
         }
 
         .btn-limpar {
@@ -292,7 +292,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
         /* ── CARD DO HERÓI ── */
         .card {
-            background: #16213e;
+            background:#FFC0CB;
             border: 1px solid #FF1493;
             border-radius: 10px;
             overflow: hidden;
@@ -312,8 +312,7 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
             width: 100%;
             height: 180px;
             object-fit: cover;
-            background: #0a0a1a;
-            display: block;
+            background: #FFC0CB;
         }
 
         .card-corpo {
@@ -505,11 +504,11 @@ $nick_logado = $_SESSION['usuario_nick'] ?? '';
 
             // Define a cor da barra conforme a porcentagem
             if ($porcentagem_hp >= 60) {
-                $cor_hp = '#2ecc71'; // Verde — saudável
+                $cor_hp = '#FF69B4'; // Verde — saudável
             } elseif ($porcentagem_hp >= 30) {
-                $cor_hp = '#f39c12'; // Amarelo — atenção
+                $cor_hp = '#FF69B4'; // Amarelo — atenção
             } else {
-                $cor_hp = '#e74c3c'; // Vermelho — crítico
+                $cor_hp = '#FF69B4'; // Vermelho — crítico
             }
             ?>
 
